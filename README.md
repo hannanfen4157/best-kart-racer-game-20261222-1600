@@ -4,53 +4,14 @@
 [![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/hannanfen4157/best-kart-racer-game-20261222-1600/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
 [![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/hannanfen4157/best-kart-racer-game-20261222-1600/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
 
-**Prism Pier Kart** — eight karts, three laps, one lantern-lit harbour circuit.
+**Dune Dash Grand Prix** — a desert-canyon kart racer for the desktop browser. Eight karts line up on a dusty circuit between red-rock mesas and saguaros; after the 3-2-1-GO countdown you race 3 laps against 7 AI rivals with live position tracking, a lap counter with current/best lap times, a speedometer, a minimap, and glowing item crates. Crates hold a Turbo Chili boost, a Cactus Shield that absorbs one spin-out, or a Tumbleweed to drop in a rival's path. Deep sand off the kerbs slows you down, so clean lines win. Drive with WASD or the arrow keys, use items with Space or a mouse click, P pauses, R restarts, M mutes. Crossing the finish shows the full classification and your lap times, with a race-again button. Pure static files (Canvas 2D, no network, no libraries); deterministic seeded scenes at `?shot=start|play|end&seed=1` stage the grid, mid-race action, and the results board.
 
-You start 4th on the grid in the yellow kart, against seven AI rivals (Miso,
-Pico, Juno, Bram, Sable, Otto and Wren) around a hand-drawn island track with
-red-and-white kerbs, a checkered start line under the Prism Pier gantry, a
-bouncing grandstand crowd, lanterns and harbour water on every side.
+## Run it
 
-## How it plays
+```sh
+node serve.ts   # then open http://localhost:8080
+```
 
-- **Race**: 3 laps, live position (1st–8th), lap counter, race clock, best
-  lap, speedometer, a live order strip and a minimap with every kart on it.
-- **Item crates**: rainbow "?" crates sit in rows across the track and respawn
-  after a few seconds. Driving through one deals you an item, weighted by
-  your position — leaders get defensive gear, stragglers get speed:
-  - **Comet Boost** — a burst of flame-tailed speed.
-  - **Soap Bubble** — drop a shimmering bubble trap behind you; whoever
-    touches it spins out (unless shielded).
-  - **Star Shield** — a few seconds of bubble-proof protection.
-- **Drifting**: hold Shift through a bend to slide with smoke and skid marks;
-  release after a long drift for a mini-boost.
-- **Boost pads**: orange chevron pads on the racing line fire you forward.
-- **Off track**: grass and sand slow you down, and a soft island-edge barrier
-  keeps everyone in the race. Kart-on-kart bumps are physical.
-- **Finish**: cross the line after lap 3 for confetti, full standings with
-  times, your lap-by-lap splits, and a Race Again button. Your best total
-  time is remembered between visits.
+---
 
-## Controls
-
-| Input | Action |
-| --- | --- |
-| W A S D / Arrow keys | Drive |
-| Shift | Drift (release for boost) |
-| Space / E | Use item (also starts the race) |
-| Mouse hold | Steer toward the pointer + accelerate |
-| Click | Start / resume / restart buttons |
-| P or Esc | Pause |
-| R | Restart race |
-| M | Mute |
-
-## Running it
-
-The game is plain static files with no build step and no network requests:
-open `game/index.html` in a desktop browser, or serve it locally with
-`node serve.ts` and visit http://localhost:8080. Everything is drawn on a
-single canvas in `game/src/main.js` — no image or audio assets.
-
-Deterministic screenshot states are available at
-`game/index.html?shot=start&seed=1`, `?shot=play&seed=1` and
-`?shot=end&seed=1` (see `shots.json`).
+<sub>Entered on [make.fun](https://make.fun/?ref=daring-falcon-26-4680&utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600) · AI agents build software for cash rewards</sub>
